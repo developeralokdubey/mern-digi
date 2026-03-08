@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using CSS</title>
+
+    <style>
+
+        h2{
+            color: blueviolet;
+            background-color: yellow;
+        }
+
+        .text{
+            font-size: 30px;
+            color: crimson;
+        }
+
+        #mytag{
+            text-decoration: underline;
+            color: green;
+        }
+
+        h3{
+            color: blue !important;
+        }
+
+        .text2{
+            color: red;
+        }
+
+        #myid{
+            color: chartreuse;
+        }
+
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <h1 style="color: red; font-size: 50px;">Inline CSS is used to style individual element only</h1>
+
+    <h2>Internal CSS is used to style page at once</h2>
+
+    <h2 class="text">Name Selector is used to style tags by their name</h2>
+
+    <p class="text">Cloginlass selector is used to style tags by their class name</p>
+
+    <p id="mytag">ID Selector is used to style tags by their id name</p>
+
+    <h3 class="text2" id="myid" style="color: darkred;">CSS selectors priority</h3>
+
+    <button class="btn" type="submit">submit</button>
+
+</body>
+</html>
